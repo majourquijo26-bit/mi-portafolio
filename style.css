@@ -297,3 +297,6 @@ nav a:hover::after { right: 0; }
 
 .project-card:nth-child(2) .project-meta { color: var(--accent-cyan); }
 .project-card:nth-child(3) .project-meta { color: var(--accent-mint); }
+
+.hero-portrait figcaption { right: 0; }
+@media (max-width: 600px) { .hero-portrait figcaption { right: 0; } }
