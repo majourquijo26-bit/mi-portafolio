@@ -300,3 +300,34 @@ nav a:hover::after { right: 0; }
 
 .hero-portrait figcaption { right: 0; }
 @media (max-width: 600px) { .hero-portrait figcaption { right: 0; } }
+
+/* Retrato: crédito completo, compacto y legible sin salirse del encuadre. */
+.hero-portrait figcaption {
+  right: 10px;
+  bottom: 16px;
+  max-width: calc(100% - 20px);
+  padding: 9px 12px;
+  background: rgba(23, 21, 27, .88);
+  color: var(--paper);
+  font: 500 11px/1.35 var(--sans);
+  overflow-wrap: anywhere;
+}
+.hero-portrait figcaption strong,
+.hero-portrait figcaption span {
+  display: block;
+}
+.hero-portrait figcaption span {
+  margin-top: 2px;
+  color: var(--accent-cyan);
+  font: 10px/1.35 var(--sans);
+  font-style: normal;
+}
+@media (max-width: 600px) {
+  .hero-portrait figcaption {
+    right: 8px;
+    bottom: 12px;
+    max-width: calc(100% - 16px);
+    padding: 8px 10px;
+    font-size: 10px;
+  }
+}
